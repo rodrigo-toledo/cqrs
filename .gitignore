@@ -1,0 +1,9 @@
+# Go
+go-cqrs/go-cqrs
+
+# Zig
+zig-cqrs/.zig-cache/
+zig-cqrs/zig-out/
+
+# Object files
+*.o
